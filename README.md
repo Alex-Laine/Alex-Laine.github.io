@@ -7,6 +7,7 @@ Portfolio personnel présentant mon parcours en Data Science et Intelligence Art
 - `index.html` : page du portfolio, avec le parcours, les projets, les compétences, les engagements et les coordonnées.
 - `style.css` : mise en page responsive et styles d’impression.
 - `cv/cv.pdf` : CV à jour, accessible depuis la page d’accueil.
+- `cv/cv.html` : source HTML du CV PDF.
 - `fonts/` : police Computer Modern Unicode Sans sous licence SIL Open Font License.
 
 ## Publication

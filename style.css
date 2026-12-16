@@ -51,6 +51,12 @@ main a, .links a { color: var(--accent); text-underline-offset: 0.15em; }
 .project h3 { margin: 0 0 0.15rem; font-size: 1.1rem; font-weight: 700; line-height: 1.3; }
 .tag { margin-left: 0.5rem; font-size: 0.8rem; font-weight: 400; font-style: italic; color: var(--ink-2); white-space: nowrap; }
 .meta { margin: 0 0 0.4rem; font-size: 0.9rem; color: var(--ink-2); }
+.project-link {
+  display: inline-block; margin-top: 0.1rem; padding: 0.3rem 0.65rem;
+  border: 1px solid var(--accent); border-radius: 0.2rem;
+  color: var(--accent); font-size: 0.9rem; font-weight: 700; text-decoration: none;
+}
+.project-link:hover, .project-link:focus-visible { color: #fff; background: var(--accent); text-decoration: none; }
 
 /* Parcours : dates à droite dans la colonne de gauche */
 .timeline { display: grid; grid-template-columns: var(--left) 1fr; gap: 0.55rem var(--gap); margin: 0; }
